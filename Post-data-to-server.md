@@ -1,5 +1,7 @@
 POST request when sending an data (a key and a image only in this case)
 
+xml : http://plus.epicollect.net/post_image_test.xml
+
 ```
 /*
 * http://plus.epicollect.net/post_image_test
