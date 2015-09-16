@@ -1,3 +1,5 @@
+xml: http://plus.epicollect.net/post_image_test.xml
+
 ```
 /*
 * http://plus.epicollect.net/post_image_test
