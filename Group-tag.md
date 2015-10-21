@@ -18,7 +18,8 @@
         <input ref="ecplus_topform_ctrl3">
             <label>Surname</label>
         </input>
-        <!-- the group ref it the first input ref belonging to a group with the suffix _group-->
+        <!-- the group ref it the first input ref belonging to a group with the suffix _group
+ The group ref below is done manually, using the ref of the latest input with a group tag and adding _group. This gives uniqueness -->
         <!-- label will be the title/header for the group, let's keep it label for consistency with legacy code-->
         <group ref="ecplus_topform_ctrl5_group" label="My awesome group">
 
