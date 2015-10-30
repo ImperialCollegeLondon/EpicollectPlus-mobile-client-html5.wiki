@@ -1,3 +1,11 @@
+some inputs can be wrapped in a group tag with some limitations:
+
+* at least 2 inputs in a group (input must be an array when parsing)
+* no groups in branches
+* no jumps for groups
+* no validation
+
+
 ```
 <?xml version="1.0" encoding="utf-8"?>
 
