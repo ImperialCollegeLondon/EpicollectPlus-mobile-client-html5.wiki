@@ -2,7 +2,7 @@ some inputs can be wrapped in a group tag with some limitations:
 
 * at least 2 inputs in a group (input must be an array when parsing), and no primary key fields can be wrapped in a group
 * no groups in branches
-* no jumps for groups
+* no jumps for groups, ad also you cannot jump to a group directly, only to a field just before the group
 * no validation
 
 
